@@ -1,0 +1,40 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+bin/
+
+# Eclipse / IDEA project metadata written by forge plugin
+eclipse/
+run/
+runs/
+
+# Generated resources that are checked-in separately if desired
+src/generated/resources/.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local logs / crashes
+*.log
+crash-reports/
+logs/
+
+# Env
+.env
+.env.local
+
+# Claude / workspace state
+.claude/
